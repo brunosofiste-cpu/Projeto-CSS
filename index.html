@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Prático: Aprendendo HTML & CSS</title>
+    
+    <!-- Esta linha é a responsável por conectar o HTML ao arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <h1>Laboratório de HTML & CSS</h1>
+        <p>Página de referência para estudo de tags e propriedades fundamentais</p>
+        <nav>
+            <ul>
+                <li><a href="#textos">Textos</a></li>
+                <li><a href="#listas">Listas</a></li>
+                <li><a href="#formularios">Formulários</a></li>
+                <li><a href="#tabelas">Tabelas</a></li>
+                <li><a href="#layout">Layout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container">
+
+        <!-- 1. TEXTOS E FORMATACÃO -->
+        <section class="card" id="textos">
+            <h2>1. Formatação de Texto</h2>
+            <p>Este é um parágrafo <span class="tag-exemplo">&lt;p&gt;</span> com texto normal.</p>
+            <p>Podemos usar <strong>negrito</strong> com <span class="tag-exemplo">&lt;strong&gt;</span> e <em>itálico</em> com <span class="tag-exemplo">&lt;em&gt;</span>.</p>
+            <p>Também é possível <mark>destacar textos</mark> usando <span class="tag-exemplo">&lt;mark&gt;</span>.</p>
+            <hr style="margin: 15px 0; border: 0; border-top: 1px solid var(--cor-borda);">
+            <h3>Subtítulo Nível 3</h3>
+            <p>Hierarquia de títulos vai do <span class="tag-exemplo">&lt;h1&gt;</span> ao <span class="tag-exemplo">&lt;h6&gt;</span>.</p>
+        </section>
+
+        <!-- 2. LISTAS E LINKS -->
+        <section class="card" id="listas">
+            <h2>2. Listas e Links</h2>
+            <p><strong>Lista Não Ordenada:</strong></p>
+            <ul class="lista-demo">
+                <li>Item de lista A</li>
+                <li>Item de lista B</li>
+            </ul>
+
+            <p><strong>Lista Ordenada:</strong></p>
+            <ol class="lista-demo">
+                <li>Primeiro passo</li>
+                <li>Segundo passo</li>
+            </ol>
+
+            <p>Link externo: <a href="https://developer.mozilla.org" target="_blank" style="color: var(--cor-primaria); font-weight: bold;">Documentação MDN</a></p>
+        </section>
+
+        <!-- 3. BOTÕES E INTERATIVIDADE -->
+        <section class="card">
+            <h2>3. Botões e Efeitos CSS</h2>
+            <p>Botão estilizado com pseudoclasse <span class="tag-exemplo">:hover</span> e transição:</p>
+            <br>
+            <button class="btn-demo" onclick="alert('Você clicou no botão!')">Clique Aqui</button>
+            <br><br>
+            <p><small>Passe o mouse por cima do botão para ver o efeito visual.</small></p>
+        </section>
+
+        <!-- 4. FORMULÁRIOS -->
+        <section class="card" id="formularios">
+            <h2>4. Elementos de Formulário</h2>
+            <form onsubmit="event.preventDefault(); alert('Formulário enviado!');">
+                <div class="campo-grupo">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" placeholder="Digite seu nome..." required>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="curso">Selecione a Área:</label>
+                    <select id="curso">
+                        <option value="html">HTML5</option>
+                        <option value="css">CSS3</option>
+                        <option value="js">JavaScript</option>
+                    </select>
+                </div>
+
+                <div class="campo-grupo">
+                    <label>Preferência:</label>
+                    <input type="radio" id="frente" name="turno" value="manha" checked>
+                    <label for="frente" style="display:inline; font-weight:normal;"> Manhã</label>
+                    &nbsp;
+                    <input type="radio" id="verso" name="turno" value="noite">
+                    <label for="verso" style="display:inline; font-weight:normal;"> Noite</label>
+                </div>
+
+                <button type="submit" class="btn-demo" style="width: 100%;">Enviar Dados</button>
+            </form>
+        </section>
+
+        <!-- 5. TABELAS -->
+        <section class="card" id="tabelas">
+            <h2>5. Tabela de Dados</h2>
+            <table class="tabela-demo">
+                <thead>
+                    <tr>
+                        <th>Tecnologia</th>
+                        <th>Função</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Estrutura da página</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>Estilo e Layout</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>Comportamento e Lógica</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- 6. LAYOUT FLEXBOX -->
+        <section class="card" id="layout">
+            <h2>6. Layout Flexbox</h2>
+            <p style="margin-bottom: 10px;">Caixas organizadas lado a lado com <span class="tag-exemplo">display: flex</span>:</p>
+            <div class="flex-container">
+                <div class="flex-item">Box 1</div>
+                <div class="flex-item">Box 2</div>
+                <div class="flex-item">Box 3</div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>Desenvolvido para fins didáticos &bull; HTML5 & CSS3</p>
+    </footer>
+
+</body>
+</html>
